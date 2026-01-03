@@ -1,0 +1,5 @@
+{
+  "name": "SketchArt Morph",
+  "description": "Transforms simple sketches into stunning artworks and generates a 10-second linear interpolation transition video in 1080p.",
+  "requestFramePermissions": []
+}
